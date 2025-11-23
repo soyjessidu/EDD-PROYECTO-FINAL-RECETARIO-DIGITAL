@@ -1,0 +1,1554 @@
+    {
+        "data": [
+            {
+                "author": {
+                    "first": "Pedro",
+                    "last": "Campos Rojas"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 1",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 15
+                },
+                "procedure": "1. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n2. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n3. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n4. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n5. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente."
+            },
+            {
+                "author": {
+                    "first": "Pedro",
+                    "last": "Santos Rivera"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 2",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 20
+                },
+                "procedure": "1. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n2. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n3. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n6. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n7. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos."
+            },
+            {
+                "author": {
+                    "first": "Juan Carlos",
+                    "last": "Santos Rivera"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 3",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 15
+                },
+                "procedure": "1. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n2. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n3. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n4. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n5. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n7. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura."
+            },
+            {
+                "author": {
+                    "first": "Ana Sofia",
+                    "last": "Paredes Ibarra"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 4",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 50
+                },
+                "procedure": "1. Mezclar los ingredientes principales hasta integrarlos bien.\n2. Cocinar durante unos minutos hasta obtener la textura deseada.\n3. Ajustar sal y condimentos al gusto.\n4. Servir caliente y disfrutar.\n5. Calentar una olla o sarten a fuego medio."
+            },
+            {
+                "author": {
+                    "first": "Jose Luis",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 5",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 45
+                },
+                "procedure": "1. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n2. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n3. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n4. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n5. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n6. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Cruz Salazar"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 6",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 50
+                },
+                "procedure": "1. Calentar una olla o sarten a fuego medio.\n2. Cocinar durante unos minutos hasta obtener la textura deseada.\n3. Mezclar los ingredientes principales hasta integrarlos bien.\n4. Servir caliente y disfrutar."
+            },
+            {
+                "author": {
+                    "first": "Maria Fernanda",
+                    "last": "Cruz Salazar"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 7",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 30
+                },
+                "procedure": "1. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n2. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n3. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n4. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n5. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n6. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n7. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente."
+            },
+            {
+                "author": {
+                    "first": "Luis",
+                    "last": "Silva Navarro"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 8",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 20
+                },
+                "procedure": "1. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n2. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n3. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n4. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n5. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n6. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n7. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente."
+            },
+            {
+                "author": {
+                    "first": "Miguel Angel",
+                    "last": "Hernandez Torres"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 9",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 10
+                },
+                "procedure": "1. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n2. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n3. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente."
+            },
+            {
+                "author": {
+                    "first": "Ana Sofia",
+                    "last": "Silva Navarro"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 10",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 30
+                },
+                "procedure": "1. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n2. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n3. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n4. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n5. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n6. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n7. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera."
+            },
+            {
+                "author": {
+                    "first": "Ana Sofia",
+                    "last": "Gomez Ramirez"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 11",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 10
+                },
+                "procedure": "1. Mezclar los ingredientes principales hasta integrarlos bien.\n2. Ajustar sal y condimentos al gusto.\n3. Cocinar durante unos minutos hasta obtener la textura deseada.\n4. Calentar una olla o sarten a fuego medio.\n5. Servir caliente y disfrutar."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Paredes Ibarra"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 12",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 50
+                },
+                "procedure": "1. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n2. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n3. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n4. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n5. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n7. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme."
+            },
+            {
+                "author": {
+                    "first": "Maria Fernanda",
+                    "last": "Campos Rojas"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 13",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 45
+                },
+                "procedure": "1. Mezclar los ingredientes principales hasta integrarlos bien.\n2. Ajustar sal y condimentos al gusto.\n3. Servir caliente y disfrutar.\n4. Cocinar durante unos minutos hasta obtener la textura deseada.\n5. Calentar una olla o sarten a fuego medio."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 14",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 20
+                },
+                "procedure": "1. Ajustar sal y condimentos al gusto.\n2. Mezclar los ingredientes principales hasta integrarlos bien.\n3. Cocinar durante unos minutos hasta obtener la textura deseada.\n4. Calentar una olla o sarten a fuego medio.\n5. Servir caliente y disfrutar."
+            },
+            {
+                "author": {
+                    "first": "Carla",
+                    "last": "Campos Rojas"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 15",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 15
+                },
+                "procedure": "1. Servir caliente y disfrutar.\n2. Mezclar los ingredientes principales hasta integrarlos bien.\n3. Cocinar durante unos minutos hasta obtener la textura deseada.\n4. Ajustar sal y condimentos al gusto."
+            },
+            {
+                "author": {
+                    "first": "Luis",
+                    "last": "Campos Rojas"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 16",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 15
+                },
+                "procedure": "1. Cocinar durante unos minutos hasta obtener la textura deseada.\n2. Servir caliente y disfrutar.\n3. Ajustar sal y condimentos al gusto.\n4. Calentar una olla o sarten a fuego medio.\n5. Mezclar los ingredientes principales hasta integrarlos bien."
+            },
+            {
+                "author": {
+                    "first": "Laura",
+                    "last": "Santos Rivera"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 17",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 10
+                },
+                "procedure": "1. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n2. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n3. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n4. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n5. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n7. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 18",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 10
+                },
+                "procedure": "1. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n2. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n3. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n4. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n5. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n6. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario."
+            },
+            {
+                "author": {
+                    "first": "Jose Luis",
+                    "last": "Campos Rojas"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 19",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 10
+                },
+                "procedure": "1. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n2. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n3. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n4. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n5. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n6. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n7. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n8. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores."
+            },
+            {
+                "author": {
+                    "first": "Maria Fernanda",
+                    "last": "Gomez Ramirez"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 20",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 50
+                },
+                "procedure": "1. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n2. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n3. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n6. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n7. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario."
+            },
+            {
+                "author": {
+                    "first": "Jose Luis",
+                    "last": "Santos Rivera"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 21",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 20
+                },
+                "procedure": "1. Cocinar durante unos minutos hasta obtener la textura deseada.\n2. Mezclar los ingredientes principales hasta integrarlos bien.\n3. Calentar una olla o sarten a fuego medio.\n4. Servir caliente y disfrutar.\n5. Ajustar sal y condimentos al gusto."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Paredes Ibarra"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 22",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 45
+                },
+                "procedure": "1. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n2. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n3. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n6. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme."
+            },
+            {
+                "author": {
+                    "first": "Carla",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Sal",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 23",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 50
+                },
+                "procedure": "1. Ajustar sal y condimentos al gusto.\n2. Cocinar durante unos minutos hasta obtener la textura deseada.\n3. Servir caliente y disfrutar.\n4. Mezclar los ingredientes principales hasta integrarlos bien."
+            },
+            {
+                "author": {
+                    "first": "Maria Fernanda",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 24",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 10
+                },
+                "procedure": "1. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n2. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n3. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n4. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n5. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n6. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n7. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n8. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario."
+            },
+            {
+                "author": {
+                    "first": "Ana Sofia",
+                    "last": "Campos Rojas"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Cebolla",
+                            "quantity": "1",
+                            "unit": "pza"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 25",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 20
+                },
+                "procedure": "1. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n2. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n3. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n4. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n5. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n6. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n7. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n8. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Cruz Salazar"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 26",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 30
+                },
+                "procedure": "1. Servir caliente y disfrutar.\n2. Calentar una olla o sarten a fuego medio.\n3. Cocinar durante unos minutos hasta obtener la textura deseada.\n4. Mezclar los ingredientes principales hasta integrarlos bien."
+            },
+            {
+                "author": {
+                    "first": "Luis",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 27",
+                "preparationTime": {
+                    "hour": 0,
+                    "minute": 30
+                },
+                "procedure": "1. Ajustar sal y condimentos al gusto.\n2. Calentar una olla o sarten a fuego medio.\n3. Cocinar durante unos minutos hasta obtener la textura deseada.\n4. Mezclar los ingredientes principales hasta integrarlos bien.\n5. Servir caliente y disfrutar."
+            },
+            {
+                "author": {
+                    "first": "Juan Carlos",
+                    "last": "Lopez Mendoza"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Pollo",
+                            "quantity": "300",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 28",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 20
+                },
+                "procedure": "1. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n2. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n3. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n4. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n5. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n6. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n7. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n8. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente."
+            },
+            {
+                "author": {
+                    "first": "Carla",
+                    "last": "Campos Rojas"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 29",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 50
+                },
+                "procedure": "1. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n2. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n3. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n4. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n5. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n6. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n7. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera."
+            },
+            {
+                "author": {
+                    "first": "Juan Carlos",
+                    "last": "Paredes Ibarra"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Huevos",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Leche",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 30",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 15
+                },
+                "procedure": "1. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n2. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n3. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n6. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario."
+            },
+            {
+                "author": {
+                    "first": "Laura",
+                    "last": "Hernandez Torres"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Ajo picado",
+                            "quantity": "10",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Vainilla",
+                            "quantity": "5",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 31",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 10
+                },
+                "procedure": "1. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n2. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n3. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n4. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores.\n5. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n6. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n7. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario."
+            },
+            {
+                "author": {
+                    "first": "Jose Luis",
+                    "last": "Cruz Salazar"
+                },
+                "category": "Navideno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Harina",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 32",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 30
+                },
+                "procedure": "1. Servir caliente y disfrutar.\n2. Calentar una olla o sarten a fuego medio.\n3. Mezclar los ingredientes principales hasta integrarlos bien.\n4. Ajustar sal y condimentos al gusto.\n5. Cocinar durante unos minutos hasta obtener la textura deseada."
+            },
+            {
+                "author": {
+                    "first": "Rosa Elena",
+                    "last": "Marin Fuentes"
+                },
+                "category": "Desayuno",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Arroz",
+                            "quantity": "200",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Queso manchego",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 33",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 45
+                },
+                "procedure": "1. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n2. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n3. Revisar constantemente la preparacion y ajustar condimentos segun sea necesario.\n4. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n5. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n6. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n7. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos.\n8. Verter liquidos necesarios y cocinar a fuego bajo para concentrar los sabores."
+            },
+            {
+                "author": {
+                    "first": "Juan Carlos",
+                    "last": "Reyes Quintero"
+                },
+                "category": "Comida",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Chile serrano",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Mantequilla",
+                            "quantity": "50",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Zanahoria",
+                            "quantity": "1",
+                            "unit": "pza"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 34",
+                "preparationTime": {
+                    "hour": 1,
+                    "minute": 50
+                },
+                "procedure": "1. Cocinar durante unos minutos hasta obtener la textura deseada.\n2. Calentar una olla o sarten a fuego medio.\n3. Ajustar sal y condimentos al gusto.\n4. Mezclar los ingredientes principales hasta integrarlos bien.\n5. Servir caliente y disfrutar."
+            },
+            {
+                "author": {
+                    "first": "Miguel Angel",
+                    "last": "Marin Fuentes"
+                },
+                "category": "Cena",
+                "ingredients": {
+                    "data": [
+                        {
+                            "name": "Aceite vegetal",
+                            "quantity": "50",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Agua",
+                            "quantity": "250",
+                            "unit": "ml"
+                        },
+                        {
+                            "name": "Azucar",
+                            "quantity": "100",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Chocolate",
+                            "quantity": "150",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Pimienta",
+                            "quantity": "5",
+                            "unit": "gr"
+                        },
+                        {
+                            "name": "Tomate",
+                            "quantity": "2",
+                            "unit": "pzas"
+                        },
+                        {
+                            "name": "Tortillas",
+                            "quantity": "6",
+                            "unit": "pzas"
+                        }
+                    ]
+                },
+                "name": "Receta Especial 35",
+                "preparationTime": {
+                    "hour": 2,
+                    "minute": 15
+                },
+                "procedure": "1. Agregar los ingredientes secundarios y permitir que se mezclen adecuadamente.\n2. Calentar una olla a fuego medio y agregar aceite vegetal para comenzar la coccion.\n3. Permitir que la mezcla repose unos minutos antes de servir para mejorar la textura.\n4. Preparar previamente todos los ingredientes para asegurar un proceso de coccion uniforme.\n5. Incorporar el ingrediente principal y mover constantemente para evitar que se adhiera.\n6. Servir el platillo con una presentacion adecuada y acompanamientos sugeridos."
+            }
+        ]
+    }

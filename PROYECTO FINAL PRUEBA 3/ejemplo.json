@@ -1,0 +1,81 @@
+{
+    "data": [
+        {
+            "author": { "first": "Maria", "last": "Gonzalez" },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Tortillas de maíz", "quantity": "10", "unit": "pzas" },
+                    { "name": "Salsa verde", "quantity": "500", "unit": "ml" },
+                    { "name": "Queso fresco", "quantity": "100", "unit": "gr" },
+                    { "name": "Crema ácida", "quantity": "50", "unit": "ml" }
+                ]
+            },
+            "name": "Chilaquiles Verdes",
+            "preparationTime": { "hour": 0, "minute": 45 },
+            "procedure": "1. Cortar las tortillas en triángulos y freír hasta que estén doradas.\n2. Calentar la salsa verde en una olla.\n3. Bañar los totopos en la salsa.\n4. Servir inmediatamente con crema, queso y cebolla al gusto."
+        },
+        {
+            "author": { "first": "Luigi", "last": "Romano" },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Harina de trigo", "quantity": "500", "unit": "gr" },
+                    { "name": "Levadura fresca", "quantity": "10", "unit": "gr" },
+                    { "name": "Salsa de tomate", "quantity": "200", "unit": "ml" },
+                    { "name": "Queso Mozzarella", "quantity": "250", "unit": "gr" },
+                    { "name": "Albahaca fresca", "quantity": "10", "unit": "hojas" }
+                ]
+            },
+            "name": "Pizza Margarita Clásica",
+            "preparationTime": { "hour": 2, "minute": 30 },
+            "procedure": "1. Mezclar harina, agua y levadura para formar la masa.\n2. Dejar reposar la masa por 2 horas.\n3. Estirar la masa en forma circular.\n4. Añadir salsa de tomate y queso.\n5. Hornear a máxima potencia por 10 minutos.\n6. Decorar con albahaca."
+        },
+        {
+            "author": { "first": "John", "last": "Doe" },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Carne molida de res", "quantity": "1", "unit": "kg" },
+                    { "name": "Pan para hamburguesa", "quantity": "4", "unit": "pzas" },
+                    { "name": "Queso Cheddar", "quantity": "4", "unit": "laminas" },
+                    { "name": "Tocino", "quantity": "100", "unit": "gr" }
+                ]
+            },
+            "name": "Hamburguesa BBQ",
+            "preparationTime": { "hour": 0, "minute": 40 },
+            "procedure": "1. Formar la carne en discos de 200g.\n2. Sazonar con sal y pimienta.\n3. Cocinar a la parrilla 4 minutos por lado.\n4. Agregar el queso para derretir.\n5. Montar en el pan con tocino y salsa BBQ."
+        },
+        {
+            "author": { "first": "Yuki", "last": "Tanaka" },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Arroz para sushi", "quantity": "300", "unit": "gr" },
+                    { "name": "Vinagre de arroz", "quantity": "50", "unit": "ml" },
+                    { "name": "Salmón fresco", "quantity": "200", "unit": "gr" },
+                    { "name": "Alga Nori", "quantity": "5", "unit": "hojas" }
+                ]
+            },
+            "name": "Rollos de Sushi de Salmón",
+            "preparationTime": { "hour": 1, "minute": 15 },
+            "procedure": "1. Lavar el arroz y cocerlo al vapor.\n2. Mezclar el arroz cocido con el vinagre.\n3. Colocar el arroz sobre el alga Nori.\n4. Poner el salmón en el centro.\n5. Enrollar firmemente con una esterilla de bambú.\n6. Cortar en 8 piezas."
+        },
+        {
+            "author": { "first": "Sofía", "last": "Vergara" },
+            "category": "Postre",
+            "ingredients": {
+                "data": [
+                    { "name": "Chocolate oscuro", "quantity": "200", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "100", "unit": "gr" },
+                    { "name": "Azúcar", "quantity": "150", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "3", "unit": "pzas" },
+                    { "name": "Harina", "quantity": "80", "unit": "gr" }
+                ]
+            },
+            "name": "Brownies Húmedos",
+            "preparationTime": { "hour": 0, "minute": 50 },
+            "procedure": "1. Derretir el chocolate con la mantequilla.\n2. Batir los huevos con el azúcar.\n3. Integrar ambas mezclas.\n4. Añadir la harina tamizada suavemente.\n5. Hornear a 180°C por 25 minutos."
+        }
+    ]
+}

@@ -1,0 +1,685 @@
+{
+    "data": [
+        {
+            "author": {
+                "first": "Pedro",
+                "last": "Campos Rojas"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" }
+                ]
+            },
+            "name": "Arroz Gratinado Mañanero",
+            "preparationTime": { "hour": 1, "minute": 15 },
+            "procedure": "1. Cocinar el arroz en agua hasta que esté suave y reservar.\n2. En un tazón aparte, batir los huevos junto con la pimienta.\n3. Calentar un sartén e incorporar el arroz con los huevos batidos, mezclando constantemente.\n4. Cubrir la mezcla con el queso manchego rallado.\n5. Tapar el sartén a fuego bajo hasta que el queso se gratine por completo."
+        },
+        {
+            "author": {
+                "first": "Pedro",
+                "last": "Santos Rivera"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Tacos de Pollo Agridulce",
+            "preparationTime": { "hour": 0, "minute": 20 },
+            "procedure": "1. Cortar el pollo en fajitas y cocinarlo a la plancha.\n2. En una olla pequeña, disolver el azúcar en el agua a fuego lento hasta formar un jarabe ligero.\n3. Verter el jarabe sobre el pollo cocido y mezclar para glasear.\n4. Calentar las tortillas y servir el pollo dulce sobre ellas."
+        },
+        {
+            "author": {
+                "first": "Juan Carlos",
+                "last": "Santos Rivera"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Crema de Tomate con Arroz",
+            "preparationTime": { "hour": 1, "minute": 15 },
+            "procedure": "1. Hervir los tomates y licuarlos con un poco de su propia agua.\n2. En una olla, tostar ligeramente la harina y verter la leche poco a poco batiendo para espesar.\n3. Incorporar la mezcla de tomate a la base de leche y harina.\n4. Agregar el arroz previamente cocido.\n5. Cocinar todo junto por 10 minutos antes de servir."
+        },
+        {
+            "author": {
+                "first": "Ana Sofia",
+                "last": "Paredes Ibarra"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" }
+                ]
+            },
+            "name": "Salsa Blanca Especial",
+            "preparationTime": { "hour": 0, "minute": 50 },
+            "procedure": "1. Picar finamente la cebolla y acitronarla en la mantequilla derretida.\n2. Agregar la harina y cocinar por un minuto sin dejar de mover.\n3. Verter el agua gradualmente mientras se bate para evitar grumos.\n4. Sazonar con la pimienta y cocinar hasta obtener el espesor deseado."
+        },
+        {
+            "author": {
+                "first": "Jose Luis",
+                "last": "Reyes Quintero"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Queso Fundido al Tomate",
+            "preparationTime": { "hour": 2, "minute": 45 },
+            "procedure": "1. Picar el tomate en cubos pequeños.\n2. Derretir la mantequilla en un sartén caliente.\n3. Sofreír el tomate en la mantequilla y agregar la pimienta.\n4. Colocar el queso manchego encima y tapar hasta fundir."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Cruz Salazar"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" }
+                ]
+            },
+            "name": "Arroz Frito Cantonés",
+            "preparationTime": { "hour": 0, "minute": 50 },
+            "procedure": "1. Cocinar el arroz en el agua y dejar enfriar.\n2. Calentar el aceite vegetal en un wok o sartén grande.\n3. Hacer huevos revueltos en el mismo sartén y separar.\n4. Saltear el arroz con el azúcar y la pimienta.\n5. Incorporar los huevos revueltos al arroz y mezclar bien antes de servir."
+        },
+        {
+            "author": {
+                "first": "Maria Fernanda",
+                "last": "Cruz Salazar"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" }
+                ]
+            },
+            "name": "Risotto Dulce de Vainilla",
+            "preparationTime": { "hour": 1, "minute": 30 },
+            "procedure": "1. Sofreír el ajo picado y agregar el arroz crudo.\n2. Verter agua caliente (no incluida en la lista pero necesaria) gradualmente mientras se mueve el arroz.\n3. Añadir la vainilla para aromatizar la mezcla.\n4. Finalizar incorporando el queso manchego para dar cremosidad."
+        },
+        {
+            "author": {
+                "first": "Luis",
+                "last": "Silva Navarro"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" }
+                ]
+            },
+            "name": "Arroz Pilaf Picante",
+            "preparationTime": { "hour": 0, "minute": 20 },
+            "procedure": "1. Picar finamente la cebolla y el chile serrano.\n2. Sofreír las verduras picadas junto con el arroz.\n3. Agregar agua, sazonar con pimienta, tapar y cocinar hasta que el líquido se evapore."
+        },
+        {
+            "author": {
+                "first": "Miguel Angel",
+                "last": "Hernandez Torres"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Crema de Vegetales Suprema",
+            "preparationTime": { "hour": 0, "minute": 10 },
+            "procedure": "1. Cocer la zanahoria, cebolla y chile serrano en agua.\n2. Licuar las verduras cocidas con la leche y la vainilla.\n3. Calentar la crema en una olla.\n4. Servir caliente con el queso manchego espolvoreado encima."
+        },
+        {
+            "author": {
+                "first": "Ana Sofia",
+                "last": "Silva Navarro"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Gratín de Tomate Agridulce",
+            "preparationTime": { "hour": 1, "minute": 30 },
+            "procedure": "1. Cortar los tomates en rodajas y colocarlos en un refractario.\n2. Mezclar el azúcar, la sal y la pimienta, y espolvorear sobre los tomates.\n3. Cubrir todo con la harina y finalmente con el queso manchego.\n4. Hornear hasta que el queso esté dorado y burbujeante."
+        },
+        {
+            "author": {
+                "first": "Ana Sofia",
+                "last": "Gomez Ramirez"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Enchiladas Suizas Cremosas",
+            "preparationTime": { "hour": 0, "minute": 10 },
+            "procedure": "1. Asar el chile serrano y licuarlo con la leche y el ajo picado.\n2. Calentar la mantequilla y freír ligeramente las tortillas.\n3. Bañar las tortillas con la salsa de leche y chile.\n4. Gratinar con el queso manchego."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Paredes Ibarra"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" }
+                ]
+            },
+            "name": "Salsa Béchamel Clásica",
+            "preparationTime": { "hour": 0, "minute": 50 },
+            "procedure": "1. Derretir la mantequilla en una olla a fuego medio.\n2. Añadir la harina de golpe y cocinar por un minuto.\n3. Verter la leche lentamente batiendo constantemente.\n4. Sazonar con pimienta y retirar del fuego al espesar."
+        },
+        {
+            "author": {
+                "first": "Maria Fernanda",
+                "last": "Campos Rojas"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Pastel de Arroz y Huevo",
+            "preparationTime": { "hour": 2, "minute": 45 },
+            "procedure": "1. Cocinar el arroz en el agua hasta que esté tierno.\n2. Picar finamente la cebolla y el tomate.\n3. En un tazón, batir los huevos con la leche y la harina.\n4. Mezclar el arroz cocido con las verduras picadas y el batido de huevo.\n5. Verter en un molde y hornear hasta que cuaje."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Reyes Quintero"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Mole Poblano Artesanal",
+            "preparationTime": { "hour": 2, "minute": 20 },
+            "procedure": "1. Cocer el pollo en agua con la cebolla, la zanahoria y la sal.\n2. Derretir el chocolate con un poco del caldo de pollo y la vainilla.\n3. Mezclar hasta obtener una salsa espesa.\n4. Servir el pollo bañado en la salsa de chocolate acompañado de las tortillas."
+        },
+        {
+            "author": {
+                "first": "Carla",
+                "last": "Campos Rojas"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Burritos de Tomate y Mantequilla",
+            "preparationTime": { "hour": 1, "minute": 15 },
+            "procedure": "1. Picar el tomate en cuadros pequeños y saltearlo en la mantequilla.\n2. Espolvorear un poco de harina sobre el tomate para espesar su jugo.\n3. Calentar las tortillas y rellenarlas con la mezcla de tomate, enrollando para formar burritos."
+        },
+        {
+            "author": {
+                "first": "Luis",
+                "last": "Campos Rojas"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" }
+                ]
+            },
+            "name": "Pan de Arroz Especiado",
+            "preparationTime": { "hour": 2, "minute": 15 },
+            "procedure": "1. Moler el arroz en seco hasta obtener un polvo fino.\n2. Mezclar el arroz molido con la harina, el azúcar, la sal y el ajo picado.\n3. Agregar el agua y el chile serrano picado para formar una masa.\n4. Hornear la masa hasta que dore por fuera."
+        },
+        {
+            "author": {
+                "first": "Laura",
+                "last": "Santos Rivera"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" }
+                ]
+            },
+            "name": "Fajitas de Pollo al Serrano",
+            "preparationTime": { "hour": 0, "minute": 10 },
+            "procedure": "1. Cortar el pollo en tiras y sazonar con sal.\n2. Picar la cebolla y el chile serrano en julianas.\n3. Calentar la mantequilla en un sartén y saltear el pollo junto con las verduras hasta que esté cocido."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Reyes Quintero"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" }
+                ]
+            },
+            "name": "Cebollitas Preparadas",
+            "preparationTime": { "hour": 1, "minute": 10 },
+            "procedure": "1. Calentar el aceite vegetal en un sartén.\n2. Cortar la cebolla en cuartos y los chiles serranos por la mitad.\n3. Freír la cebolla y los chiles en el aceite.\n4. Sazonar generosamente con sal antes de servir."
+        },
+        {
+            "author": {
+                "first": "Jose Luis",
+                "last": "Campos Rojas"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" }
+                ]
+            },
+            "name": "Pechugas Empanizadas al Gratín",
+            "preparationTime": { "hour": 2, "minute": 10 },
+            "procedure": "1. Cortar el pollo en filetes y sazonar con pimienta.\n2. Pasar los filetes por harina, y luego por una mezcla de huevo batido con leche.\n3. Freír el pollo hasta que esté dorado.\n4. Colocar rodajas de chile serrano y el queso manchego sobre el pollo caliente.\n5. Tapar unos minutos para fundir el queso."
+        },
+        {
+            "author": {
+                "first": "Maria Fernanda",
+                "last": "Gomez Ramirez"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Estofado de Pollo al Cacao",
+            "preparationTime": { "hour": 1, "minute": 50 },
+            "procedure": "1. Sellar las piezas de pollo en aceite vegetal caliente.\n2. Agregar la zanahoria picada y cubrir todo con el agua.\n3. Añadir el chocolate y la vainilla, cocinando a fuego lento hasta espesar la salsa.\n4. Servir decorando con queso manchego rallado."
+        },
+        {
+            "author": {
+                "first": "Jose Luis",
+                "last": "Santos Rivera"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" }
+                ]
+            },
+            "name": "Pollo en Salsa Negra",
+            "preparationTime": { "hour": 0, "minute": 20 },
+            "procedure": "1. Sofreír la cebolla y el chile serrano picados en el aceite vegetal.\n2. Agregar el pollo troceado y dorar.\n3. Disolver el chocolate y la harina en un poco de agua y añadir la vainilla.\n4. Verter la salsa negra sobre el pollo y cocinar unos minutos más."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Paredes Ibarra"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Tomates Asados a la Mantequilla",
+            "preparationTime": { "hour": 0, "minute": 45 },
+            "procedure": "1. Cortar los tomates a la mitad horizontalmente.\n2. Colocarlos en un sartén caliente con la mantequilla derretida.\n3. Sazonar con sal y pimienta.\n4. Cocinar a fuego bajo hasta que los tomates estén tiernos y jugosos."
+        },
+        {
+            "author": {
+                "first": "Carla",
+                "last": "Reyes Quintero"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Sal", "quantity": "10", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Cazuela de Pollo y Chocolate",
+            "preparationTime": { "hour": 1, "minute": 50 },
+            "procedure": "1. Cocinar el pollo y desmenuzarlo.\n2. Licuar el tomate con el chile serrano y el chocolate.\n3. Mezclar la salsa con el pollo y sazonar con sal en una cazuela.\n4. Agregar los huevos batidos sobre la mezcla y cocinar hasta cuajar.\n5. Terminar espolvoreando queso manchego."
+        },
+        {
+            "author": {
+                "first": "Maria Fernanda",
+                "last": "Reyes Quintero"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Buñuelos Ahogados",
+            "preparationTime": { "hour": 1, "minute": 10 },
+            "procedure": "1. Cortar las tortillas en tiras y tostarlas o freírlas hasta que estén crujientes.\n2. Hervir la leche con el azúcar, el ajo y la cebolla (para un sabor exótico).\n3. Bañar las tortillas crujientes en la leche caliente aromatizada justo antes de servir."
+        },
+        {
+            "author": {
+                "first": "Ana Sofia",
+                "last": "Campos Rojas"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Cebolla", "quantity": "1", "unit": "pza" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Caldo Tlalpeño Especial",
+            "preparationTime": { "hour": 2, "minute": 20 },
+            "procedure": "1. Hervir el agua en una olla grande con el pollo, el ajo y la cebolla.\n2. Agregar la zanahoria picada en rodajas y el tomate en cubos.\n3. Cocinar a fuego medio hasta que el pollo esté suave y las verduras cocidas.\n4. Servir el caldo muy caliente y añadir cubos de queso manchego al final."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Cruz Salazar"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" }
+                ]
+            },
+            "name": "Tacos de Arroz Agridulce",
+            "preparationTime": { "hour": 2, "minute": 30 },
+            "procedure": "1. Cocinar el arroz y mezclarlo aún caliente con el azúcar y la vainilla.\n2. Picar el chile serrano finamente e incorporarlo al arroz dulce.\n3. Calentar las tortillas y rellenar con la mezcla de arroz.\n4. Espolvorear queso manchego antes de cerrar el taco."
+        },
+        {
+            "author": {
+                "first": "Luis",
+                "last": "Reyes Quintero"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Crepas de Chocolate Mexicanas",
+            "preparationTime": { "hour": 0, "minute": 30 },
+            "procedure": "1. Licuar la leche, los huevos, la harina, el chocolate y el azúcar para hacer una salsa espesa.\n2. Calentar las tortillas ligeramente en un comal.\n3. Sumergir las tortillas en la mezcla de chocolate caliente.\n4. Servir y espolvorear una pizca de pimienta para resaltar el sabor."
+        },
+        {
+            "author": {
+                "first": "Juan Carlos",
+                "last": "Lopez Mendoza"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Pollo", "quantity": "300", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" }
+                ]
+            },
+            "name": "Pollo a la Vainilla Glaseado",
+            "preparationTime": { "hour": 1, "minute": 20 },
+            "procedure": "1. Sellar las piezas de pollo en un sartén caliente.\n2. Licuar el tomate con la leche, el azúcar y la vainilla.\n3. Verter la mezcla licuada sobre el pollo en el sartén.\n4. Cocinar a fuego bajo hasta que la salsa se reduzca y glasee el pollo."
+        },
+        {
+            "author": {
+                "first": "Carla",
+                "last": "Campos Rojas"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Tortillas Dulces a la Mantequilla",
+            "preparationTime": { "hour": 2, "minute": 50 },
+            "procedure": "1. Untar generosamente la mantequilla sobre las tortillas.\n2. Espolvorear el azúcar y una pizca de pimienta sobre ellas.\n3. Calentar en el comal hasta que el azúcar se caramelice y las tortillas doren."
+        },
+        {
+            "author": {
+                "first": "Juan Carlos",
+                "last": "Paredes Ibarra"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Huevos", "quantity": "2", "unit": "pzas" },
+                    { "name": "Leche", "quantity": "250", "unit": "ml" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Pastel de Zanahoria y Queso",
+            "preparationTime": { "hour": 1, "minute": 15 },
+            "procedure": "1. Rallar la zanahoria finamente.\n2. Batir la mantequilla con el azúcar y los huevos hasta acremar.\n3. Alternar la harina y la leche en la mezcla, batiendo bien.\n4. Incorporar la zanahoria rallada y el queso manchego en cubos.\n5. Hornear hasta que al insertar un palillo salga limpio."
+        },
+        {
+            "author": {
+                "first": "Laura",
+                "last": "Hernandez Torres"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Ajo picado", "quantity": "10", "unit": "gr" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Vainilla", "quantity": "5", "unit": "ml" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Zanahorias Glaseadas al Cacao",
+            "preparationTime": { "hour": 1, "minute": 10 },
+            "procedure": "1. Pelar y cortar las zanahorias en rodajas finas.\n2. Saltear el ajo picado en la mantequilla y agregar las zanahorias.\n3. Añadir el chocolate troceado y la vainilla.\n4. Cocinar a fuego bajo removiendo constantemente hasta que las zanahorias estén tiernas y cubiertas de chocolate."
+        },
+        {
+            "author": {
+                "first": "Jose Luis",
+                "last": "Cruz Salazar"
+            },
+            "category": "Navideño",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Harina", "quantity": "200", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" }
+                ]
+            },
+            "name": "Salsa Oscura Navideña",
+            "preparationTime": { "hour": 1, "minute": 30 },
+            "procedure": "1. Asar los tomates en un comal y licuarlos.\n2. Calentar el aceite vegetal y dorar ligeramente la harina.\n3. Agregar el puré de tomate y el chocolate a la harina dorada.\n4. Mover constantemente a fuego medio hasta obtener una salsa espesa y brillante."
+        },
+        {
+            "author": {
+                "first": "Rosa Elena",
+                "last": "Marin Fuentes"
+            },
+            "category": "Desayuno",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Arroz", "quantity": "200", "unit": "gr" },
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Queso manchego", "quantity": "100", "unit": "gr" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Tacos de Arroz a la Jardinera",
+            "preparationTime": { "hour": 1, "minute": 45 },
+            "procedure": "1. Calentar el aceite y freír el arroz junto con la zanahoria picada y el chile serrano.\n2. Agregar agua (necesaria para cocción) y cocinar hasta que el arroz esté listo.\n3. Calentar las tortillas y rellenarlas con el arroz a la jardinera.\n4. Decorar con queso manchego antes de servir."
+        },
+        {
+            "author": {
+                "first": "Juan Carlos",
+                "last": "Reyes Quintero"
+            },
+            "category": "Comida",
+            "ingredients": {
+                "data": [
+                    { "name": "Chile serrano", "quantity": "2", "unit": "pzas" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Mantequilla", "quantity": "50", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Zanahoria", "quantity": "1", "unit": "pza" }
+                ]
+            },
+            "name": "Vegetales Salteados al Chocolate",
+            "preparationTime": { "hour": 1, "minute": 50 },
+            "procedure": "1. Cortar la zanahoria y el chile serrano en tiras largas.\n2. Derretir la mantequilla en un sartén y saltear las verduras.\n3. Sazonar con pimienta.\n4. Rallar el chocolate encima justo antes de servir para que se derrita con el calor."
+        },
+        {
+            "author": {
+                "first": "Miguel Angel",
+                "last": "Marin Fuentes"
+            },
+            "category": "Cena",
+            "ingredients": {
+                "data": [
+                    { "name": "Aceite vegetal", "quantity": "50", "unit": "ml" },
+                    { "name": "Agua", "quantity": "250", "unit": "ml" },
+                    { "name": "Azucar", "quantity": "100", "unit": "gr" },
+                    { "name": "Chocolate", "quantity": "150", "unit": "gr" },
+                    { "name": "Pimienta", "quantity": "5", "unit": "gr" },
+                    { "name": "Tomate", "quantity": "2", "unit": "pzas" },
+                    { "name": "Tortillas", "quantity": "6", "unit": "pzas" }
+                ]
+            },
+            "name": "Enmoladas Dulces Sencillas",
+            "preparationTime": { "hour": 2, "minute": 15 },
+            "procedure": "1. Hervir los tomates en agua, pelarlos y licuarlos con el chocolate y el azúcar.\n2. Freír ligeramente las tortillas en el aceite vegetal.\n3. Sumergir las tortillas en la salsa de chocolate y tomate caliente.\n4. Servir dobladas con un toque de pimienta por encima."
+        }
+    ]
+}
